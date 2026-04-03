@@ -1,6 +1,6 @@
 ---
 name: cx-config
-disable-model-invocation: true
+disable-model-invocation: false
 description: >
   CX 工作流 — 配置管理。查看或修改项目级 `开发文档/CX工作流/配置.json`
   中公开的少量字段。仅在用户明确调用 `/cx:cx-config` 时执行。

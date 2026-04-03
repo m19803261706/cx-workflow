@@ -1,6 +1,6 @@
 ---
 name: cx-scope
-disable-model-invocation: true
+disable-model-invocation: false
 description: >
   CX 工作流 — 项目蓝图探讨。当用户提到"蓝图"、"整体规划"、"项目范围"、
   "scope"、"项目探讨"、"功能方案"时触发。多轮对话探讨项目或功能方案，

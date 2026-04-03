@@ -1,6 +1,6 @@
 ---
 name: cx-init
-disable-model-invocation: true
+disable-model-invocation: false
 description: >
   CX 工作流 — 项目初始化。每个项目都单独确认 developer_id、GitHub 同步策略、
   agent teams、code review、worktree isolation、auto memory，并建立项目级

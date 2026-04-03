@@ -1,6 +1,6 @@
 ---
 name: cx-fix
-disable-model-invocation: true
+disable-model-invocation: false
 description: >
   CX 工作流 — Bug 修复。当用户提到"修 bug"、"fix"、"报错"、"debug"、
   "修复"时触发。默认走快速修复路径，复杂问题再升级为更深入的调查。

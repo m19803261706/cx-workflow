@@ -1,6 +1,6 @@
 ---
 name: cx-prd
-disable-model-invocation: true
+disable-model-invocation: false
 description: >
   CX 工作流 — 需求收集与规模评估。当用户提到"新功能"、"需求"、"PRD"、
   "我想做一个"、"帮我规划"、"收集需求"、"功能规划"时触发。
