@@ -1,0 +1,4 @@
+interface:
+  display_name: "CXD Config"
+  short_description: "管理项目级 CXD 配置"
+  default_prompt: "Inspect or update the project-level cxd configuration for this repository without touching runtime lease state."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "CXD Exec"
+  short_description: "执行 CXD 任务并维护 lease"
+  default_prompt: "Follow the shared cxd workflow exec protocol, execute the next cxd task from Codex, enforce worktree and lease checks, implement the change, test it, and update shared state."
